@@ -1,0 +1,19 @@
+{
+  "name": "saas_starter_template",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/chari-1707/SAAS_PRODUCT#readme",
+  "bugs": {
+    "url": "https://github.com/chari-1707/SAAS_PRODUCT/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chari-1707/SAAS_PRODUCT.git"
+  },
+  "author": "Chari",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

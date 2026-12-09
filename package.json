@@ -9,6 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@clerk/nextjs": "^7.12.3",
     "@tailwindcss/postcss": "^4.3.5",
     "daisyui": "^5.8.3",
     "next": "16.5.1",
